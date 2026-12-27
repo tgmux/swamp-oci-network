@@ -41,7 +41,7 @@ globalArguments:
   compartmentId: ocid1.compartment.oc1..aaaa
   displayName: main
   dnsLabel: main
-  cidrBlocks: [10.20.0.0/16]
+  cidrBlocks: [192.0.2.0/24]
 ---
 # @dodgy-cloud/oci-network/security-list: main-default-rules
 globalArguments:
@@ -78,7 +78,7 @@ globalArguments:
   vcnId: ${{ data.latest("main-vcn", "vcn").attributes.id }}
   displayName: private
   dnsLabel: private
-  cidrBlock: 10.20.1.0/24
+  cidrBlock: 192.0.2.0/26
   routeTableId: ${{ data.latest("main-private-routes", "routeTable").attributes.id }}
 ```
 
