@@ -1,0 +1,5 @@
+node_modules/
+*.log
+.swamp.yaml
+.swamp/
+.swamp-sources.yaml

@@ -1,0 +1,27 @@
+manifestVersion: 1
+name: "@dodgy-cloud/oci-network"
+version: "2026.12.27.1"
+description: |
+  Manages OCI networking with the official OCI SDK: virtual cloud networks,
+  subnets, internet, NAT and service gateways, route tables, security lists
+  (the VCN's default one included) and network security groups, each with
+  drift detection. Authenticates with an API key, a session token, or an
+  instance or resource principal.
+license: MIT
+repository: https://github.com/tgmux/swamp-oci-network
+labels:
+  - oci
+  - oracle-cloud
+  - networking
+  - vcn
+  - firewall
+behaviors:
+  - vcn.ts
+  - subnet.ts
+  - gateway.ts
+  - route_table.ts
+  - security_list.ts
+  - nsg.ts
+additionalFiles:
+  - README.md
+  - LICENSE
